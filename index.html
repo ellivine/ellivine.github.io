@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>elvin</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        @font-face {
+            font-family: 'CC Yuletide Log Medium';
+            src: url('CC-Yuletide-Log-Medium-Regular-400.woff2') format('woff2'),
+                 url('CC-Yuletide-Log-Medium-Regular-400.woff') format('woff'),
+                 url('CC-Yuletide-Log-Medium-Regular-400.ttf') format('truetype');
+            font-weight: 400;
+            font-style: normal;
+            font-display: swap;
+        }
+    </style>
+</head>
+<body>
+    <!-- Видео фон -->
+    <video class="video-background" autoplay muted loop id="background-video">
+        <source src="background.mp4" type="video/mp4">
+        <!-- Fallback для браузеров без поддержки видео -->
+    </video>
+    
+    <!-- Слайдер громкости -->
+    <div class="volume-control volume-control-fixed" id="volume-control">
+        <img src="volume-icon.png" alt="Volume" class="volume-icon" onerror="this.innerHTML='🔊'">
+        <div class="slider-container">
+            <input type="range" id="volume-slider" class="volume-slider" min="0" max="100" value="10">
+        </div>
+        <div class="volume-muted-overlay" id="volume-muted-overlay"></div>
+    </div>
+    
+    <div class="container">
+        <div class="profile">
+            <div class="avatar">
+                <a href="https://www.youtube.com/results?search_query=told+you+i%27m+fine" target="_blank" class="avatar-link">
+                    <img src="avatar.jpg" alt="elvin" class="avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="avatar-placeholder" style="display: none;">E</div>
+                </a>
+            </div>
+            
+            <h1 class="name" id="name-click">elvin</h1>
+            <p class="subtitle" id="copyable-text">ellivine</p>
+            <div class="copy-notification" id="copy-notification">私はすでにあなたのバッファにいます</div>
+            <p class="title">Приветта</p>
+            
+            <div class="links">
+                <a href="https://www.youtube.com/channel/UCd8cg9iAKCCkYL3SN2RFC4g" target="_blank" class="link">
+                    <span class="link-icon">📺</span>
+                    <span class="link-text">YouTube</span>
+                </a>
+                
+                <a href="https://soundcloud.com/ellivine" target="_blank" class="link">
+                    <span class="link-icon">🎵</span>
+                    <span class="link-text">SoundCloud</span>
+                </a>
+                
+                <a href="https://github.com/ellivine" target="_blank" class="link">
+                    <span class="link-icon">📁</span>
+                    <span class="link-text">GitHub</span>
+                </a>
+                
+                <a href="https://www.reddit.com/user/ellivine-chan/" target="_blank" class="link">
+                    <span class="link-icon">🔴</span>
+                    <span class="link-text">Reddit</span>
+                </a>
+                
+                <div class="link discord-link" id="discord-copy">
+                    <span class="link-icon">💬</span>
+                    <span class="link-text">Discord</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

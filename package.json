@@ -1,0 +1,13 @@
+{
+  "name": "bio-site",
+  "version": "1.0.0",
+  "description": "Personal bio website",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "dev": "npx http-server . -p 3000 -o -c-1"
+  },
+  "keywords": ["bio", "personal", "website"],
+  "author": "Your Name",
+  "license": "MIT"
+}
